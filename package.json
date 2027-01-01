@@ -39,7 +39,7 @@
     "@fontsource-variable/instrument-sans": "^5.3.1",
     "@fontsource-variable/newsreader": "^5.3.1",
     "chart.js": "^4.6.3",
-    "preact": "^10.29.8",
+    "preact": "^11.3.0",
     "tldts": "^7.6.8"
   },
   "devDependencies": {
